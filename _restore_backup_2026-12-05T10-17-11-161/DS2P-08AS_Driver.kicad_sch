@@ -1,0 +1,198 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b8b5135f-4b2d-4aa0-a1ce-4deede0fee5d")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 67.31 148.59)
+		(size 29.21 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5d491ad0-6482-439f-a924-ee9e96bc0871")
+		(property "Sheetname" "Opto_IO_StepDir"
+			(at 67.31 147.8784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "buff2.kicad_sch"
+			(at 67.31 182.1946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DS2P-08AS_Driver"
+				(path "/b8b5135f-4b2d-4aa0-a1ce-4deede0fee5d"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 140.97 148.59)
+		(size 30.48 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b4d79760-5488-4a12-9b95-08d98e747e81")
+		(property "Sheetname" "Panel_TM1637"
+			(at 140.97 147.8784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "buff4.kicad_sch"
+			(at 140.97 182.1946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DS2P-08AS_Driver"
+				(path "/b8b5135f-4b2d-4aa0-a1ce-4deede0fee5d"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 105.41 148.59)
+		(size 29.21 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b91c2d92-3751-4688-8211-da4ee37180f4")
+		(property "Sheetname" "Power_Stage_Connector"
+			(at 105.41 147.8784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "buff3.kicad_sch"
+			(at 105.41 182.1946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DS2P-08AS_Driver"
+				(path "/b8b5135f-4b2d-4aa0-a1ce-4deede0fee5d"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 27.94 148.59)
+		(size 29.21 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f26f8053-6097-4f0c-a773-f725fb1538f1")
+		(property "Sheetname" "Interfaces_RS485_Enc"
+			(at 27.94 147.8784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "buff1.kicad_sch"
+			(at 27.94 182.1946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "DS2P-08AS_Driver"
+				(path "/b8b5135f-4b2d-4aa0-a1ce-4deede0fee5d"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
